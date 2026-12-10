@@ -126,7 +126,34 @@ a:focus-visible {
   text-transform: lowercase;
 }
 
-@media (max-width: 54rem) {
+@media (max-width: 60rem) and (min-width: 44.01rem) and (min-height: 32.01rem) {
+  :root {
+    --edge: clamp(1.5rem, 3.5vw, 2.5rem);
+  }
+
+  body {
+    column-gap: clamp(1.5rem, 3vw, 3rem);
+    font-size: clamp(1rem, 2.35vw, 1.35rem);
+  }
+}
+
+@media (max-height: 32rem) and (orientation: landscape) {
+  :root {
+    --edge: clamp(1.15rem, 3vw, 2rem);
+  }
+
+  body {
+    column-gap: clamp(1.5rem, 4vw, 3rem);
+    font-size: clamp(0.9rem, 2.2vw, 1.1rem);
+    line-height: 1.45;
+  }
+
+  main {
+    gap: 0.85em;
+  }
+}
+
+@media (max-width: 44rem) and (min-height: 32.01rem) {
   :root {
     --edge: clamp(1.5rem, 6vw, 2.75rem);
   }
