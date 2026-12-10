@@ -122,10 +122,6 @@ a:focus-visible {
   outline-offset: 2px;
 }
 
-.links .keys {
-  text-transform: capitalize;
-}
-
 @media (max-width: 60rem) and (min-width: 44.01rem) and (min-height: 32.01rem) {
   :root {
     --edge: clamp(1.5rem, 3.5vw, 2.5rem);
